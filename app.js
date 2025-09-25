@@ -1,3 +1,207 @@
+const car = {
+    name : "BMW",
+    color:"white",
+    weight:"900kg",
+    start :function (){
+        console.log("car is starting")
+ 
+    }
+}
+console.log(car.name),
+console.log(car['color']),
+car.start()
+ 
+const person = {
+    firstName : "Kowsar",
+    lastName :"Ahmed",
+    id :668829,
+    fullName : function (){
+        return this.firstName + " " + this.lastName;
+    }
+}
+console.log(person.fullName())
+ 
+num1 = 10;
+num2 = 6 ;
+num3 = 15;
+ 
+if(num1>num2 && num1>num3){
+    console.log("The bigNumber is :" + num1)
+}
+ 
+else if(num2>num1 && num2>num3){
+    console.log("The bigNumber is :"+ num2)
+}
+ 
+else{
+    console.log("The bigNumber is :" + num3)
+}
+ 
+let number1 =11;
+let number2 = 9;
+let number3 = 13;
+ 
+if (number1 >number2 && number1 > number3){
+ 
+    console.log(`The Big Number is : ${number1}`)
+ 
+}
+else if (number2 >number2 && number2 > number3){
+ 
+    console.log(`The Big Number is : ${number2}`)
+}
+ 
+else{
+    console.log(`The Big Number is : ${number3}`)
+}
+ 
+let num1 = 20;
+let num2 = 10;
+let num3 = 30;
+ 
+if(num1<num2 && num1<num3){
+    console.log("The smallest Number is :" +num1)
+}
+else if (num2<num1 && num2<num3){
+    console.log("The Smallest Number is :" +num2)
+}
+else{
+    console.log("The smallest Number is :" +num3)
+}
+ 
+let mark =79;
+ 
+if(mark > 100 || mark <0 ){
+    console.log("Invalid Mark");
+}
+else if(mark>=80){
+    console.log("A+");
+}
+else if( mark >= 70){
+    console.log("A-");
+ 
+}
+else if(mark >= 60){
+  console.log("A")
+}
+else if(mark >= 33){
+    console.log("pass")
+}
+else{
+    console.log("fail")
+}
+ 
+let myMark = 80;
+ 
+if(mark > 100 || mark <0 ){
+    console.log("Invalid Mark");
+}
+ else if(myMark >= 80){
+    console.log("I got A+")
+}
+else if( myMark >=70){
+    console.log("I got A-")
+}
+else if( myMark >=60){
+     console.log("I got A")
+}
+else{
+    if(myMark>=33){
+        console.log("I am pass")
+ 
+    }
+    else if(myMark<=32){
+        console.log("I am fail")
+    }
+}
+ 
+for(let a=1; a>=-5 ;a--){
+    console.log(a)
+}
+for (let b = 1 ; b<=8; b++){
+    console.log(b)
+ 
+}
+let students = [ "rahim","karim","sabbir","tanjir"];
+ 
+for( let s =0; s < students.length ; s++){
+    console.log(students[s])
+ 
+}
+ 
+let catagories = ["bad","good","honest","silent"];
+ 
+for(let quality = 0 ; quality < catagories.length ; quality++){
+    console.log(catagories[quality])
+}
+ 
+let marks = [95, 82, 67, 54, 30, 78];
+let total = 0;
+let passedStudents = [];
+ 
+for (let i = 0; i < marks.length; i++) {
+    let mark = marks[i];
+ 
+    // মার্কস যোগ করা
+    total += mark;
+ 
+    // ফিল্টার করা: যারা পাস করেছে (mark >= 33)
+    if (mark >= 33) {
+        passedStudents.push(mark);
+    }
+}
+ 
+console.log("\nTotal Marks:", total);
+console.log("Passed Students:", passedStudents);
+ 
+let Marks = [64,55,67,90,38,22,44,33,26];
+let total = 0;
+let passedStudents = [];
+ 
+for( let i = 0 ; i< Marks.length; i++ ){
+    let marks = Marks[i];
+ 
+    total +=marks;
+    if(marks >=33){
+        passedStudents.push(marks);
+    }
+}
+console.log("Total Marks :" ,total)
+console.log( "PassedStudents :",passedStudents)
+ 
+const fruits = ["Apple","Mango","orange","banana"];
+ 
+fruits[2]="pineapple";
+ 
+console.log( fruits[2]);
+fruits.push("lemon");
+fruits.unshift("licchi");
+// fruits.pop();
+// fruits.shift();
+ 
+console.log(fruits);
+ 
+let mylist = fruits.length;
+ 
+console.log(toString, mylist)
+ 
+const my_friends_names = ["Soikot","Hasim", "Mahi","Mormo"];
+ 
+ my_friends_names.splice(2, 1, "Shaon","Tuhin","Leon");
+ 
+// console.log(my_friends_names)
+ 
+// const best_friend = my_friends_names.slice (5);
+// console.log(best_friend);
+ 
+const friends = [...my_friends_names].sort();
+const friendsReverse =[...friends].reverse();
+ 
+// console.log(friends);
+console.log(friendsReverse);
+ 
+----- if else condition start ----\\
+
 let age = 12;
 
 if (age >= 0 && age <= 12) {

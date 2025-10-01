@@ -122,7 +122,7 @@ for (let b = 1 ; b<=8; b++){
     console.log(b)
  
 }
-let students = [ "rahim","karim","sabbir","tanjir"];
+// let students = [ "rahim","karim","sabbir","tanjir"];
  
 for( let s =0; s < students.length ; s++){
     console.log(students[s])
@@ -136,8 +136,8 @@ for(let quality = 0 ; quality < catagories.length ; quality++){
 }
  
 let marks = [95, 82, 67, 54, 30, 78];
-let total = 0;
-let passedStudents = [];
+// let total = 0;
+// let passedStudents = [];
  
 for (let i = 0; i < marks.length; i++) {
     let mark = marks[i];
@@ -200,7 +200,7 @@ const friendsReverse =[...friends].reverse();
 // console.log(friends);
 console.log(friendsReverse);
  
------ if else condition start ----\\
+//----- if else condition start ----\\
 
 let age = 12;
 
@@ -492,3 +492,36 @@ if (attempts >= 1 && attempts <= 3) {
   console.log("Your account is locked");
 }
 
+
+
+const points = [22,43,56,67,34,65,21,34];
+points.sort(function (a,b){
+  return a-b;
+});
+
+for(let point = 0 ; point < points.length; point++){
+  console.log(points[point])
+
+}
+
+console.log(points);
+
+const students =["akash","mahi","ridoy","nahid" ,"bijoy"];
+students.sort();
+console.log(students);
+students.sort(console.log(students));
+
+for (let number = 0; number < points.length; number++){
+
+  for(let student = 0 ; student < students.length; student++ ){
+  console.log(students[student]);
+
+}
+
+}
+
+const user ={ "Name":"Kowsar" ,"Roll":"668829"}
+
+for(key in user){
+  console.log(user[key]);
+}
